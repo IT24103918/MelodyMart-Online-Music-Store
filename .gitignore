@@ -1,0 +1,16 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Logs
+logs/
+*.log
+
+# Dependencies & Build outputs
+node_modules/
+dist/
+target/
+build/
